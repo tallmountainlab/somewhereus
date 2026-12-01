@@ -608,5 +608,55 @@
   "author": "Jon Sullivan",
   "license": "Public domain",
   "license_url": ""
+ },
+ "smokies-ridges": {
+  "from": "great-smoky-mountains-guide/5",
+  "alt": "Layers of blue mountain ridges seen from Kuwohi",
+  "caption": "The view east from Kuwohi, ridge after ridge of the Smokies",
+  "title": "File:View east from Clingman's Dome GSMNP NC1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_east_from_Clingman%27s_Dome_GSMNP_NC1.jpg",
+  "author": "Acroterion",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "cades-cove-cabin": {
+  "from": "great-smoky-mountains-guide/4",
+  "alt": "An old log cabin and barn in a meadow at Cades Cove",
+  "caption": "An old homestead in Cades Cove",
+  "title": "File:Dan Lawson place GSMNP TN1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dan_Lawson_place_GSMNP_TN1.jpg",
+  "author": "Acroterion",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kuwohi-tower": {
+  "from": "great-smoky-mountains-guide/6",
+  "alt": "The spiral ramp of the Kuwohi observation tower among fir trees",
+  "caption": "The observation tower on Kuwohi, long known as Clingmans Dome",
+  "title": "File:Clingmans Dome observation tower TN2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Clingmans_Dome_observation_tower_TN2.jpg",
+  "author": "Acroterion",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "laurel-falls": {
+  "from": "great-smoky-mountains-guide/8",
+  "alt": "Laurel Falls cascading over dark rock in a green forest",
+  "caption": "Laurel Falls, one of the park's most popular walks",
+  "title": "File:Laurel Falls Kaldari.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Laurel_Falls_Kaldari.jpg",
+  "author": "Kaldari",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "newfound-gap-fall": {
+  "from": "great-smoky-mountains-guide/10",
+  "alt": "Autumn colors on the mountains near Newfound Gap",
+  "caption": "October color near Newfound Gap",
+  "title": "File:Newfound Gap - October 2023 - Sarah Stierch 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Newfound_Gap_-_October_2023_-_Sarah_Stierch_03.jpg",
+  "author": "Missvain",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
  }
 }
