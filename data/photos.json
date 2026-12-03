@@ -658,5 +658,45 @@
   "author": "Missvain",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "tunnel-view": {
+  "from": "yosemite-guide/2",
+  "alt": "Yosemite Valley from Tunnel View with El Capitan and Bridalveil Fall",
+  "caption": "Tunnel View, the first look at Yosemite Valley",
+  "title": "File:Yosemite National Park, Tunnel View, 2024-07 CN-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park,_Tunnel_View,_2024-07_CN-01.jpg",
+  "author": "Steffen Schmitz (more photos)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "el-capitan-merced": {
+  "from": "yosemite-guide/3",
+  "alt": "El Capitan above the Merced River and green meadows",
+  "caption": "El Capitan from the valley floor, beside the Merced River",
+  "title": "File:Valley View Yosemite August 2013 002.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Valley_View_Yosemite_August_2013_002.jpg",
+  "author": "King of Hearts",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "half-dome-glacier-point": {
+  "from": "yosemite-guide/8",
+  "alt": "Half Dome seen from near Glacier Point",
+  "caption": "Half Dome from near Glacier Point",
+  "title": "File:Half Dome from near Glacier Point.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Half_Dome_from_near_Glacier_Point.jpg",
+  "author": "Thomas Wolf, www.foto-tw.de",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "grizzly-giant": {
+  "from": "yosemite-guide/9",
+  "alt": "The huge trunk of the Grizzly Giant sequoia in the Mariposa Grove",
+  "caption": "The Grizzly Giant in the Mariposa Grove",
+  "title": "File:Yosemite National Park (CA, USA), Mariposa Grove of Giant Sequoias, Grizzly Giant -- 2022 -- 2754.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park_(CA,_USA),_Mariposa_Grove_of_Giant_Sequoias,_Grizzly_Giant_--_2022_--_2754.jpg",
+  "author": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
