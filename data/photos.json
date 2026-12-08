@@ -698,5 +698,55 @@
   "author": "Dietmar Rabich",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "seven-mile-bridge": {
+  "from": "florida-keys-road-trip/2",
+  "alt": "The old and new Seven Mile Bridges crossing turquoise water",
+  "caption": "The Seven Mile Bridge, old and new, side by side",
+  "title": "File:Seven Mile Bridge, Florida Keys aerial (2003).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seven_Mile_Bridge,_Florida_Keys_aerial_(2003).jpg",
+  "author": "United States Department of Transportation",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "bahia-honda-aerial": {
+  "from": "florida-keys-road-trip/3",
+  "alt": "Aerial view of Bahia Honda Key and the old railroad bridge",
+  "caption": "Bahia Honda Key and its broken railroad bridge",
+  "title": "File:Aerial view of Bahia Honda Key 2025-05-17.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bahia_Honda_Key_2025-05-17.jpg",
+  "author": "Schwerdf",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "mallory-square-sunset": {
+  "from": "florida-keys-road-trip/6",
+  "alt": "Sunset over the water from Mallory Pier in Key West",
+  "caption": "Sunset from Mallory Square, Key West's nightly ritual",
+  "title": "File:MalloryPierKeyWestSunset.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MalloryPierKeyWestSunset.jpg",
+  "author": "L4librarian",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "southernmost-point": {
+  "from": "florida-keys-road-trip/7",
+  "alt": "The Southernmost Point buoy in Key West",
+  "caption": "The Southernmost Point buoy, 90 miles to Cuba",
+  "title": "File:Southernmost point buoy, NE view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Southernmost_point_buoy,_NE_view.jpg",
+  "author": "Radomianin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "fort-jefferson": {
+  "from": "florida-keys-road-trip/9",
+  "alt": "Brick archways inside Fort Jefferson",
+  "caption": "The brick arches of Fort Jefferson, Dry Tortugas",
+  "title": "File:Fort Jefferson FL11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fort_Jefferson_FL11.jpg",
+  "author": "Acroterion",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
