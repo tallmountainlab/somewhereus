@@ -748,5 +748,55 @@
   "author": "Acroterion",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "logan-pass": {
+  "from": "glacier-national-park-guide/5",
+  "alt": "Meadows and peaks at Logan Pass in Glacier National Park",
+  "caption": "Logan Pass, at the top of the Going-to-the-Sun Road",
+  "title": "File:Logan Pass GNP 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Logan_Pass_GNP_1.jpg",
+  "author": "Acroterion",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "red-jammer-bus": {
+  "from": "glacier-national-park-guide/9",
+  "alt": "A vintage red jammer tour bus in Glacier National Park",
+  "caption": "A red \"jammer,\" the park's 1930s tour bus",
+  "title": "File:Red Jammer Bus Glacier National Park Montana ( 5 Views ) (6001368813).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Jammer_Bus_Glacier_National_Park_Montana_(_5_Views_)_(6001368813).jpg",
+  "author": "Loco Steve",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "lake-mcdonald-rocks": {
+  "from": "glacier-national-park-guide/4",
+  "alt": "Colorful stones on the shore of Lake McDonald",
+  "caption": "The colorful stones of Lake McDonald",
+  "title": "File:Lake McDonald... ROCKS (28884892473).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_McDonald..._ROCKS_(28884892473).jpg",
+  "author": "m01229",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "many-glacier-hotel": {
+  "from": "glacier-national-park-guide/8",
+  "alt": "Many Glacier Hotel on Swiftcurrent Lake below the mountains",
+  "caption": "Many Glacier Hotel, built by the Great Northern Railway",
+  "title": "File:Many Glacier Lodge 04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Many_Glacier_Lodge_04.jpg",
+  "author": "Chris Light",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "swiftcurrent-sunrise": {
+  "from": "glacier-national-park-guide/7",
+  "alt": "Sunrise on the peaks above Swiftcurrent Lake",
+  "caption": "Sunrise over Swiftcurrent Lake, seen from Many Glacier",
+  "title": "File:Sunrise at Swiftcurrent Lake as seen from the Many Glacier Hotel (48490111337).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Swiftcurrent_Lake_as_seen_from_the_Many_Glacier_Hotel_(48490111337).jpg",
+  "author": "GlacierNPS",
+  "license": "Public domain",
+  "license_url": ""
  }
 }
