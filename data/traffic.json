@@ -1,55 +1,7 @@
 {
  "source": "cloudflare",
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "days": [
-  {
-   "date": "2026-11-06",
-   "page_views": 75,
-   "requests": 2512,
-   "unique_visitors": 93
-  },
-  {
-   "date": "2026-11-07",
-   "page_views": 74,
-   "requests": 1303,
-   "unique_visitors": 130
-  },
-  {
-   "date": "2026-11-08",
-   "page_views": 66,
-   "requests": 1666,
-   "unique_visitors": 81
-  },
-  {
-   "date": "2026-11-09",
-   "page_views": 139,
-   "requests": 2227,
-   "unique_visitors": 44
-  },
-  {
-   "date": "2026-11-10",
-   "page_views": 33,
-   "requests": 1036,
-   "unique_visitors": 62
-  },
-  {
-   "date": "2026-11-11",
-   "page_views": 95,
-   "requests": 266,
-   "unique_visitors": 107
-  },
-  {
-   "date": "2026-11-12",
-   "page_views": 77,
-   "requests": 2444,
-   "unique_visitors": 100
-  },
-  {
-   "date": "2026-11-13",
-   "page_views": 67,
-   "requests": 1044,
-   "unique_visitors": 162
-  },
   {
    "date": "2026-11-14",
    "page_views": 65,
@@ -184,9 +136,57 @@
   },
   {
    "date": "2026-12-06",
-   "page_views": 51,
-   "requests": 387,
-   "unique_visitors": 128
+   "page_views": 147,
+   "requests": 1179,
+   "unique_visitors": 262
+  },
+  {
+   "date": "2026-12-07",
+   "page_views": 102,
+   "requests": 1179,
+   "unique_visitors": 235
+  },
+  {
+   "date": "2026-12-08",
+   "page_views": 247,
+   "requests": 813,
+   "unique_visitors": 241
+  },
+  {
+   "date": "2026-12-09",
+   "page_views": 104,
+   "requests": 552,
+   "unique_visitors": 156
+  },
+  {
+   "date": "2026-12-10",
+   "page_views": 185,
+   "requests": 810,
+   "unique_visitors": 152
+  },
+  {
+   "date": "2026-12-11",
+   "page_views": 193,
+   "requests": 1047,
+   "unique_visitors": 255
+  },
+  {
+   "date": "2026-12-12",
+   "page_views": 93,
+   "requests": 1327,
+   "unique_visitors": 154
+  },
+  {
+   "date": "2026-12-13",
+   "page_views": 123,
+   "requests": 917,
+   "unique_visitors": 187
+  },
+  {
+   "date": "2026-12-14",
+   "page_views": 4,
+   "requests": 11,
+   "unique_visitors": 11
   }
  ]
 }
