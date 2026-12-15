@@ -798,5 +798,55 @@
   "author": "GlacierNPS",
   "license": "Public domain",
   "license_url": ""
+ },
+ "stowe-church": {
+  "from": "new-england-fall-foliage-road-trip/5",
+  "alt": "A white church steeple among autumn trees in Stowe, Vermont",
+  "caption": "The church steeple in Stowe, Vermont, in October",
+  "title": "File:NewEngland Fall.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NewEngland_Fall.jpg",
+  "author": "Patrick",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "vermont-covered-bridge": {
+  "from": "new-england-fall-foliage-road-trip/1",
+  "alt": "A long covered bridge over a river with fall-colored hills in Vermont",
+  "caption": "A Vermont covered bridge in peak color",
+  "title": "File:Vermont fall covered bridge 2009.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Vermont_fall_covered_bridge_2009.JPG",
+  "author": "chensiyuan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kancamagus-highway": {
+  "from": "new-england-fall-foliage-road-trip/4",
+  "alt": "Orange and red trees along the Kancamagus Highway",
+  "caption": "Fall color along the Kancamagus Highway",
+  "title": "File:Kancamagus highway (8109109475).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kancamagus_highway_(8109109475).jpg",
+  "author": "KimonBerlin",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "mohawk-trail-postcard": {
+  "from": "new-england-fall-foliage-road-trip/7",
+  "alt": "A vintage postcard of the Mohawk Trail along the Deerfield River",
+  "caption": "An old postcard of the Mohawk Trail along the Deerfield River",
+  "title": "File:Along the Deerfield River, Mohawk Trail, Mass (73324).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Along_the_Deerfield_River,_Mohawk_Trail,_Mass_(73324).jpg",
+  "author": "Tichnor Bros. postcard",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "acadia-fall": {
+  "from": "new-england-fall-foliage-road-trip/9",
+  "alt": "A lake surrounded by autumn color in Acadia National Park",
+  "caption": "Autumn in Acadia National Park, Maine",
+  "title": "File:Acadia National Park (16a518b5-8b59-4f03-a092-409e3abd18aa).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Acadia_National_Park_(16a518b5-8b59-4f03-a092-409e3abd18aa).jpg",
+  "author": "Victoria Stauffenberg",
+  "license": "Public domain",
+  "license_url": ""
  }
 }
