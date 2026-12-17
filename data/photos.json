@@ -848,5 +848,55 @@
   "author": "Victoria Stauffenberg",
   "license": "Public domain",
   "license_url": ""
+ },
+ "grand-canyon-mather-point": {
+  "from": "grand-canyon-guide/1",
+  "alt": "Layers of red rock and drifting clouds seen from Mather Point",
+  "caption": "The Grand Canyon from Mather Point, with clouds drifting below the rim",
+  "title": "File:Grand Canyon Mather Point 2013.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Mather_Point_2013.jpg",
+  "author": "Tuxyso",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "desert-view-watchtower": {
+  "from": "grand-canyon-guide/4",
+  "alt": "The stone Desert View Watchtower among juniper trees",
+  "caption": "The Desert View Watchtower, designed by Mary Colter",
+  "title": "File:Desert View Tower, GCNP, AZ 20110810 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Desert_View_Tower,_GCNP,_AZ_20110810_1.jpg",
+  "author": "DXR",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "watchtower-murals": {
+  "from": "grand-canyon-guide/3",
+  "alt": "Painted murals inside the Desert View Watchtower",
+  "caption": "Murals inside the Watchtower",
+  "title": "File:Le Grand Canyon 2016 Desert View Watchtower (6).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Le_Grand_Canyon_2016_Desert_View_Watchtower_(6).JPG",
+  "author": "Pierre André",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "grand-canyon-rim": {
+  "from": "grand-canyon-guide/5",
+  "alt": "A visitor sitting on a rock ledge above the Grand Canyon",
+  "caption": "Looking out from the South Rim",
+  "title": "File:The Grand Canyon, Arizona.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Grand_Canyon,_Arizona.jpg",
+  "author": "Paxson Woelber",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "grand-canyon-railway": {
+  "from": "grand-canyon-guide/7",
+  "alt": "Grand Canyon Railway steam locomotive No. 29 at the South Rim",
+  "caption": "Steam locomotive No. 29 of the Grand Canyon Railway",
+  "title": "File:Grand Canyon Railway 29 2015 003.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Railway_29_2015_003.jpg",
+  "author": "Mike Peel",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
