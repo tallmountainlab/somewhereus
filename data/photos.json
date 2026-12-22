@@ -898,5 +898,45 @@
   "author": "Mike Peel",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "sedona-cathedral-rock-creek": {
+  "from": "sedona-guide/1",
+  "alt": "Cathedral Rock glowing red above Oak Creek",
+  "caption": "Cathedral Rock from Red Rock Crossing on Oak Creek",
+  "title": "File:Cathedral Rock - Sedona AZ-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cathedral_Rock_-_Sedona_AZ-1.jpg",
+  "author": "Terrydarc",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "devils-bridge": {
+  "from": "sedona-guide/5",
+  "alt": "The natural sandstone arch of Devil's Bridge",
+  "caption": "Devil's Bridge, a natural arch you can walk across",
+  "title": "File:Devil's Bridge Trail, Sedona, Arizona - panoramio (38).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Devil%27s_Bridge_Trail,_Sedona,_Arizona_-_panoramio_(38).jpg",
+  "author": "davidpinter",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "chapel-holy-cross": {
+  "from": "sedona-guide/7",
+  "alt": "The Chapel of the Holy Cross built into red rock",
+  "caption": "The Chapel of the Holy Cross, built in 1956",
+  "title": "File:Chapel of the Holy Cross, Sedona, AZ.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Holy_Cross,_Sedona,_AZ.jpg",
+  "author": "Matthew P. Del Buono",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "cathedral-rock-trail": {
+  "from": "sedona-guide/2",
+  "alt": "Cathedral Rock seen across dry grass and juniper",
+  "caption": "Cathedral Rock from the trail",
+  "title": "File:Cathedral Rock, Sedona (46131198634).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cathedral_Rock,_Sedona_(46131198634).jpg",
+  "author": "Shawn Hinsey",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
  }
 }
