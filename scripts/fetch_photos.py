@@ -9,6 +9,7 @@ for each file. A human (or Claude) then picks one per page.
 import json
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -39,9 +40,14 @@ def search(q, quality, old=False):
         "gsrnamespace": 6, "gsrlimit": 15, "gsrsearch": term,
         "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1800,
     }
-    data = json.loads(get(API + "?" + urllib.parse.urlencode(params)))
-    if "error" in data or "warnings" in data:
-        print("api says", q, data.get("error") or data.get("warnings"))
+    for attempt in range(5):  # Commons search sometimes answers "too busy": wait and retry
+        data = json.loads(get(API + "?" + urllib.parse.urlencode(params)))
+        if "too-busy" not in str(data.get("error", {}).get("code", "")):
+            break
+        time.sleep(5 * (attempt + 1))
+    if "error" in data:
+        print("api says", q, data["error"].get("code"))
+    time.sleep(1)
     pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]
