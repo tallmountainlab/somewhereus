@@ -40,6 +40,8 @@ def search(q, quality, old=False):
         "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1800,
     }
     data = json.loads(get(API + "?" + urllib.parse.urlencode(params)))
+    if "error" in data or "warnings" in data:
+        print("api says", q, data.get("error") or data.get("warnings"))
     pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]
