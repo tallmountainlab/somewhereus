@@ -938,5 +938,55 @@
   "author": "Shawn Hinsey",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "zion-canyon": {
+  "from": "zion-national-park-guide/1",
+  "alt": "Zion Canyon seen from above with red and cream cliffs",
+  "caption": "Zion Canyon from the Canyon Overlook Trail",
+  "title": "File:Overlook trail view - Zion Canyon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Overlook_trail_view_-_Zion_Canyon.jpg",
+  "author": "Óðinn",
+  "license": "CC BY-SA 2.5 ca",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en"
+ },
+ "the-narrows": {
+  "from": "zion-national-park-guide/4",
+  "alt": "The Virgin River flowing through the narrow walls of The Narrows",
+  "caption": "The Narrows, where the trail is the river",
+  "title": "File:Zion - The Narrows.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zion_-_The_Narrows.jpg",
+  "author": "Jason",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "angels-landing-white-throne": {
+  "from": "zion-national-park-guide/6",
+  "alt": "Angels Landing and the Great White Throne against a blue sky",
+  "caption": "Angels Landing, left, and the Great White Throne",
+  "title": "File:Angels Landing and the Great White Throne.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Angels_Landing_and_the_Great_White_Throne.jpg",
+  "author": "Óðinn",
+  "license": "CC BY-SA 2.5 ca",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en"
+ },
+ "angels-landing-view": {
+  "from": "zion-national-park-guide/3",
+  "alt": "View down Zion Canyon framed by a pine tree from Angels Landing",
+  "caption": "The view from Angels Landing down Zion Canyon",
+  "title": "File:Angels Landing.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Angels_Landing.jpg",
+  "author": "Tobias Alt",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kolob-canyons": {
+  "from": "zion-national-park-guide/9",
+  "alt": "Red finger canyons and junipers in the Kolob Canyons section of Zion",
+  "caption": "Kolob Canyons, the quieter side of Zion",
+  "title": "File:Kolob Canyons part of Zion National Park.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Kolob_Canyons_part_of_Zion_National_Park.JPG",
+  "author": "Michael Gäbler",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
  }
 }
