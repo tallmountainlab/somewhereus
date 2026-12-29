@@ -40,14 +40,14 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/2.5"
  },
  "bryce-amphitheater": {
-  "from": "utah-mighty-five-road-trip/3",
-  "alt": "Thousands of orange hoodoos filling the Bryce Amphitheater",
-  "caption": "The Bryce Amphitheater.",
-  "title": "File:Bryce Canyon Amphitheater Hoodoos Panorama.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bryce_Canyon_Amphitheater_Hoodoos_Panorama.jpg",
-  "author": "Jon Zander (digon3)",
+  "from": "bryce-canyon-guide/8",
+  "alt": "Orange hoodoos dusted with snow in the morning light at Bryce Canyon",
+  "caption": "Sunrise on the snowy hoodoos of Bryce Amphitheater",
+  "title": "File:Bryce Canyon (lever de soleil).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bryce_Canyon_(lever_de_soleil).jpg",
+  "author": "Ymaup",
   "license": "CC BY-SA 3.0",
-  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
  },
  "hickman-bridge": {
   "from": "utah-mighty-five-road-trip/7",
@@ -988,5 +988,45 @@
   "author": "Michael Gäbler",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "thors-hammer": {
+  "from": "bryce-canyon-guide/5",
+  "alt": "Thor's Hammer, a hoodoo with a balanced cap rock, in Bryce Canyon",
+  "caption": "Thor's Hammer, seen from the Navajo Loop",
+  "title": "File:Thor's Hammer-Bryce Canyon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thor%27s_Hammer-Bryce_Canyon.jpg",
+  "author": "Tobias Alt",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "navajo-loop-trail": {
+  "from": "bryce-canyon-guide/4",
+  "alt": "Hikers on a trail among pines and red rock at the bottom of Bryce Canyon",
+  "caption": "On the trail among the hoodoos",
+  "title": "File:USA 10638 Bryce Canyon Luca Galuzzi 2007.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:USA_10638_Bryce_Canyon_Luca_Galuzzi_2007.jpg",
+  "author": "Luca Galuzzi",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "bryce-panorama": {
+  "from": "bryce-canyon-guide/2",
+  "alt": "A panorama of thousands of hoodoos in Bryce Amphitheater",
+  "caption": "Bryce Amphitheater, the largest collection of hoodoos on Earth",
+  "title": "File:Bryce Canyon Amphitheater Hoodoos Panorama.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bryce_Canyon_Amphitheater_Hoodoos_Panorama.jpg",
+  "author": "Jon Zander",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "agua-canyon": {
+  "from": "bryce-canyon-guide/7",
+  "alt": "Hoodoos and distant snowy peaks from Agua Canyon Overlook",
+  "caption": "Agua Canyon Overlook, on the road to Rainbow Point",
+  "title": "File:Hoodoos and distant snow-covered peaks from Agua Canyon Overlook, Bryce Canyon National Park, Utah.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hoodoos_and_distant_snow-covered_peaks_from_Agua_Canyon_Overlook,_Bryce_Canyon_National_Park,_Utah.jpg",
+  "author": "Christian David",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
