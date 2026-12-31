@@ -1028,5 +1028,35 @@
   "author": "Christian David",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "trail-ridge-road": {
+  "from": "rocky-mountain-national-park-guide/3",
+  "alt": "Trail Ridge Road curving along the high tundra under storm clouds",
+  "caption": "Trail Ridge Road, the highest continuous paved road in the US",
+  "title": "File:Trail Ridge Road, Rocky Mountains National Park 20110824 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trail_Ridge_Road,_Rocky_Mountains_National_Park_20110824_1.jpg",
+  "author": "DXR",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "moraine-park-elk": {
+  "from": "rocky-mountain-national-park-guide/6",
+  "alt": "Bull elk grazing in the golden grass of Moraine Park",
+  "caption": "Elk in Moraine Park in autumn",
+  "title": "File:Elk in Moraine Park, RMNP (265539004).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elk_in_Moraine_Park,_RMNP_(265539004).jpg",
+  "author": "KimonBerlin",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "stanley-hotel": {
+  "from": "rocky-mountain-national-park-guide/8",
+  "alt": "The white Stanley Hotel in Estes Park",
+  "caption": "The Stanley Hotel in Estes Park, built in 1909",
+  "title": "File:Stanley Hotel, Estes Park.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stanley_Hotel,_Estes_Park.jpg",
+  "author": "Miguel Vieira from Walnut Creek, CA, USA",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
  }
 }
