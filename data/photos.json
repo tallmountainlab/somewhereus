@@ -1058,5 +1058,35 @@
   "author": "Miguel Vieira from Walnut Creek, CA, USA",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "dream-lake": {
+  "from": "rocky-mountain-national-park-guide/2",
+  "alt": "Dream Lake below Hallett Peak in Rocky Mountain National Park",
+  "caption": "Dream Lake and Hallett Peak, a short hike from Bear Lake",
+  "title": "File:Dream Lake - Rocky Mountain National Park (52579978780).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dream_Lake_-_Rocky_Mountain_National_Park_(52579978780).jpg",
+  "author": "Andrew Parlette",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "bear-lake": {
+  "from": "rocky-mountain-national-park-guide/4",
+  "alt": "Mountains reflected in still Bear Lake surrounded by pines",
+  "caption": "Bear Lake on a calm morning",
+  "title": "File:Bear Lake Colorado (51586599534).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bear_Lake_Colorado_(51586599534).jpg",
+  "author": "G. Lamar",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "alpine-visitor-center": {
+  "from": "rocky-mountain-national-park-guide/10",
+  "alt": "The Alpine Visitor Center with a bank of snow in summer",
+  "caption": "The Alpine Visitor Center near the top of Trail Ridge Road, snow and all",
+  "title": "File:Alpine Visitor Center -Rocky Mountain National Park, Colorado -3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alpine_Visitor_Center_-Rocky_Mountain_National_Park,_Colorado_-3.jpg",
+  "author": "Sarbjit Bahga",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
